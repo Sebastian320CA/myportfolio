@@ -97,7 +97,7 @@ export default async function Home({ params }: Props) {
                             </a>
                             <a
                                 href={whatsappUrl}
-                                target="+57 3213554709"
+                                target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label={t("whatsappLabel")}
                                 className={secondaryButton}
@@ -110,7 +110,7 @@ export default async function Home({ params }: Props) {
                         <div className="flex flex-wrap gap-3">
                             <a
                                 href={SITE.github}
-                                target="https://github.com/Sebastian320CA"
+                                target="_blank"
                                 rel="noopener noreferrer"
                                 className={secondaryButton}
                             >
@@ -119,7 +119,7 @@ export default async function Home({ params }: Props) {
                             </a>
                             <a
                                 href={SITE.linkedin}
-                                target="https://www.linkedin.com/in/sebastian-cetina/"
+                                target="_blank"
                                 rel="noopener noreferrer"
                                 className={secondaryButton}
                             >
@@ -149,14 +149,14 @@ export default async function Home({ params }: Props) {
 
                     {/* Terminal card */}
                     <div
-                        className="w-full max-w-lg justify-self-center overflow-hidden rounded-lg border border-line bg-panel shadow-2xl shadow-black/40 lg:justify-self-end"
+                        className="group w-full max-w-lg justify-self-center overflow-hidden rounded-lg border border-line bg-panel shadow-2xl shadow-black/40 transition-[border-color,box-shadow,translate] duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-accent/20 motion-reduce:transition-none motion-reduce:hover:translate-y-0 lg:justify-self-end"
                         aria-hidden="true"
                     >
-                        <div className="flex items-center gap-1.5 border-b border-line px-4 py-3">
-                            <span className="h-2.5 w-2.5 rounded-full bg-line" />
-                            <span className="h-2.5 w-2.5 rounded-full bg-line" />
-                            <span className="h-2.5 w-2.5 rounded-full bg-line" />
-                            <span className="ml-3 font-mono text-xs text-muted">
+                        <div className="flex items-center gap-1.5 border-b border-line px-4 py-3 transition-colors duration-300 group-hover:border-accent/20">
+                            <span className="h-2.5 w-2.5 rounded-full bg-line transition-colors duration-300 group-hover:bg-red-400/80" />
+                            <span className="h-2.5 w-2.5 rounded-full bg-line transition-colors duration-300 group-hover:bg-yellow-400/80" />
+                            <span className="h-2.5 w-2.5 rounded-full bg-line transition-colors duration-300 group-hover:bg-green-400/80" />
+                            <span className="ml-3 font-mono text-xs text-muted transition-colors duration-300 group-hover:text-soft">
                                 ~/sebastian
                             </span>
                         </div>
@@ -223,7 +223,7 @@ export default async function Home({ params }: Props) {
                     {"// "}
                     {t("featured.label")}
                 </span>
-                <article className="mt-6 grid gap-8 rounded-lg border border-line bg-panel p-6 sm:p-8 lg:grid-cols-[1.2fr_1fr]">
+                <article className="mt-6 grid gap-8 rounded-lg border border-line bg-panel p-6 transition-colors hover:border-accent/40 sm:p-8 lg:grid-cols-[1.2fr_1fr]">
                     <div>
                         <h2 className="text-2xl font-bold tracking-tight">
                             {t("featured.title")}
