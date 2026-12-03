@@ -20,8 +20,3 @@ For a lighter use of RAM, run `npm run build` and then `npm start`.
 | Tech icons | `lib/tech.tsx` |
 | Contact links | `lib/site.ts` |
 | Colors and fonts | `app/globals.css` |
-
-## Project videos
-
-Videos live on YouTube, not in the repo. To add or change one, set `youtubeId` on the project in
-`lib/projects.ts`. An unlisted video works, and the page embeds it lazily.
