@@ -18,7 +18,7 @@
     "student": "Systems Engineering Student",
     "location": "Bogotá, Colombia",
     "greeting": "Hi, I'm",
-    "intro": "I build maintainable backend applications with Java and Spring Boot, with a focus on software architecture, databases, Linux and DevOps practices.",
+    "intro": "I build backend systems with Java and Spring Boot. Before writing code, I want to understand the problem of the person who will use the system. I like systems that make sense: well-modeled data, clear roles, and code someone else can read without me explaining it.",
     "openTo": "Open to internships and junior backend roles, in Colombia or remote.",
     "emailCta": "Email me",
     "whatsappCta": "WhatsApp",
