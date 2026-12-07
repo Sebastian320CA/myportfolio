@@ -2,6 +2,10 @@ import type { IconType } from "react-icons";
 import {
     FaDesktop,
     FaDocker,
+    FaGlobeAmericas,
+    FaEye,
+    FaMicrophone,
+    FaRobot,
     FaGithub,
     FaJava,
     FaLeaf,
@@ -19,6 +23,7 @@ import {
     SiMysql,
     SiNextdotjs,
     SiNodedotjs,
+    SiMaplibre,
     SiPostgresql,
     SiReact,
     SiSonarqubecloud,
@@ -26,7 +31,10 @@ import {
     SiSpringboot,
     SiSpringsecurity,
     SiThymeleaf,
+    SiTailwindcss,
     SiTypescript,
+    SiVercel,
+    SiVitest,
 } from "react-icons/si";
 import { VscCode } from "react-icons/vsc";
 
@@ -57,6 +65,14 @@ export const TECH = {
     hexagonal: { name: "Hexagonal Architecture", Icon: FaProjectDiagram, color: "text-accent" },
     python: { name: "Python", Icon: FaPython, color: "text-yellow-400" },
     nextjs: { name: "Next.js", Icon: SiNextdotjs, color: "text-white" },
+    tailwind: { name: "Tailwind CSS", Icon: SiTailwindcss, color: "text-cyan-400" },
+    maplibre: { name: "MapLibre GL", Icon: SiMaplibre, color: "text-sky-400" },
+    ocr: { name: "OCR (Tesseract.js)", Icon: FaEye, color: "text-violet-400" },
+    pdfjs: { name: "pdf.js", Icon: FaGlobeAmericas, color: "text-red-400" },
+    speech: { name: "Web Speech API", Icon: FaMicrophone, color: "text-pink-400" },
+    kiro: { name: "Kiro", Icon: FaRobot, color: "text-violet-300" },
+    vitest: { name: "Vitest", Icon: SiVitest, color: "text-lime-400" },
+    vercel: { name: "Vercel", Icon: SiVercel, color: "text-white" },
 } satisfies Record<string, { name: string; Icon: IconType; color: string }>;
 
 export type TechKey = keyof typeof TECH;

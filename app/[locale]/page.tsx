@@ -173,7 +173,7 @@ export default async function Home({ params }: Props) {
                             <p className="pt-3">
                                 <span className="text-accent">$</span> ls projects/
                             </p>
-                            <p className="text-soft">hospital-service/  san_rafael/  areas-de-vida/ Haunted-Atlas</p>
+                            <p className="text-soft">haunted-atlas/  hospital-service/  san_rafael/  areas-de-vida/</p>
                             <p className="pt-3">
                                 <span className="text-accent">$</span> status
                             </p>
