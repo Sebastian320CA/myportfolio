@@ -82,6 +82,11 @@
     "videoOnly": "Video demonstration only (source code unavailable)",
     "videoTitle": "Demo video: {title}",
     "items": {
+      "hauntedAtlas": {
+        "kind": "Web App · Kiroween 2026 Hackathon",
+        "title": "Haunted Atlas: a living map for printed books",
+        "description": "Point your phone at a printed page, or open a whole book as a PDF, and the places in the text come alive on a night globe: a voice reads the passage and a red thread stitches each word to its place on the map. It reads photos and PDFs in English and Spanish with OCR that runs in the browser, finds real places even with old spellings, and has three prepared books (Dracula, Around the World in Eighty Days and María). Everything runs on the device: nothing is uploaded. Built with Kiro for the Kiroween 2026 hackathon."
+      },
       "scanner": {
         "kind": "Backend · Team Project",
         "title": "VulnScope: Vulnerability Scanner",
@@ -107,7 +112,8 @@
         "title": "University Voting System",
         "description": "Digital voting platform developed for university elections, designed to provide a secure, intuitive, and real-time voting experience for students and faculty."
       }
-    }
+    },
+    "demo": "Live demo"
   },
   "credentials": {
     "label": "Credentials",

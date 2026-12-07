@@ -1,6 +1,6 @@
 import type { TechRef } from "./tech";
 
-export type ProjectId = "scanner" | "hospitalService" | "monitor" | "ecogrow" | "voting";
+export type ProjectId = "hauntedAtlas" | "scanner" | "hospitalService" | "monitor" | "ecogrow" | "voting";
 
 export interface Project {
     id: ProjectId;
@@ -8,11 +8,31 @@ export interface Project {
     repoUrl?: string;
     /** YouTube video ID (unlisted is fine). The demo is embedded lazily. */
     youtubeId?: string;
+    /** Live version of the project, if it has one. */
+    demoUrl?: string;
     /** Set to false only when the project has no public source code. */
     sourceAvailable?: boolean;
 }
 
 export const PROJECTS: Project[] = [
+    {
+        id: "hauntedAtlas",
+        youtubeId: "Of9ylUm_1ho",
+        repoUrl: "https://github.com/Sebastian320CA/HauntedAtlas",
+        demoUrl: "https://haunted-atlas.vercel.app",
+        tech: [
+            { key: "typescript" },
+            { key: "nextjs" },
+            { key: "react" },
+            { key: "tailwind" },
+            { key: "ocr" },
+            { key: "pdfjs" },
+            { key: "maplibre" },
+            { key: "speech" },
+            { key: "vitest" },
+            { key: "kiro" },
+        ],
+    },
     {
         id: "scanner",
         youtubeId: "Dhu3PyfF8_c",

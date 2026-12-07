@@ -1,5 +1,5 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { FaGithub } from "react-icons/fa";
+import { FaExternalLinkAlt, FaGithub } from "react-icons/fa";
 import { PROJECTS } from "@/lib/projects";
 import ProjectMedia from "../../components/ProjectMedia";
 import SectionHeading from "../../components/SectionHeading";
@@ -13,28 +13,28 @@ export default async function Projects({ params }: Props) {
     const t = await getTranslations("projects");
 
     return (
-        <main className="container mx-auto max-w-5xl px-6 py-16">
+        <main className="container mx-auto max-w-6xl px-6 py-16">
             <SectionHeading
                 label={t("label")}
                 title={t("title")}
                 intro={t("intro")}
             />
 
-            <div className="grid grid-cols-1 gap-10">
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8">
                 {PROJECTS.map((project, index) => {
                     const title = t(`items.${project.id}.title`);
 
                     return (
                         <article
                             key={project.id}
-                            className="overflow-hidden rounded-lg border border-line bg-panel transition-colors hover:border-accent/40"
+                            className="flex flex-col overflow-hidden rounded-lg border border-line bg-panel transition-colors hover:border-accent/40"
                         >
                             <ProjectMedia
                                 project={project}
                                 title={t("videoTitle", { title })}
                             />
 
-                            <div className="p-6 sm:p-8">
+                            <div className="flex flex-1 flex-col p-5 sm:p-6">
                                 <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-widest">
                                     <span className="text-accent">
                                         {String(index + 1).padStart(2, "0")}
@@ -44,11 +44,11 @@ export default async function Projects({ params }: Props) {
                                     </span>
                                 </div>
 
-                                <h2 className="mt-2 text-2xl font-bold tracking-tight">
+                                <h2 className="mt-2 text-xl font-bold tracking-tight sm:text-2xl">
                                     {title}
                                 </h2>
 
-                                <p className="mt-3 leading-relaxed text-muted">
+                                <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
                                     {t(`items.${project.id}.description`)}
                                 </p>
 
@@ -58,7 +58,7 @@ export default async function Projects({ params }: Props) {
                                     ))}
                                 </ul>
 
-                                <div className="mt-6">
+                                <div className="mt-auto flex flex-wrap gap-3 pt-6">
                                     {project.repoUrl ? (
                                         <a
                                             href={project.repoUrl}
@@ -74,6 +74,17 @@ export default async function Projects({ params }: Props) {
                                             {t("videoOnly")}
                                         </span>
                                     ) : null}
+                                    {project.demoUrl && (
+                                        <a
+                                            href={project.demoUrl}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center gap-2 rounded-md border border-line bg-panel px-4 py-2 text-sm font-medium text-soft transition-colors hover:border-accent/50 hover:text-white"
+                                        >
+                                            <FaExternalLinkAlt className="h-3.5 w-3.5" aria-hidden="true" />
+                                            {t("demo")}
+                                        </a>
+                                    )}
                                 </div>
                             </div>
                         </article>
