@@ -15,6 +15,8 @@
   },
   "home": {
     "role": "Desarrollador Backend",
+    "focus": "Java · Spring Boot · PostgreSQL",
+    "cv": "CV",
     "student": "Estudiante de Ingeniería de Sistemas",
     "location": "Bogotá, Colombia",
     "greeting": "Hola, soy",
