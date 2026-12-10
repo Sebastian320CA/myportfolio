@@ -37,6 +37,7 @@ export const PROJECTS: Project[] = [
         id: "scanner",
         youtubeId: "Dhu3PyfF8_c",
         repoUrl: "https://github.com/daimersonAvila/vuInscope",
+        demoUrl: "https://vulnscope-sigma.vercel.app",
         tech: [
             { key: "python" },
             { key: "flask" },
