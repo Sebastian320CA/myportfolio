@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import {
     FaBriefcase,
+    FaChevronDown,
     FaEnvelope,
     FaFilePdf,
     FaGithub,
@@ -70,6 +71,9 @@ export default async function Home({ params }: Props) {
                             <p className="mt-3 text-xl font-semibold text-accent sm:text-3xl">
                                 {t("role")}
                             </p>
+                            <p className="mt-2 font-mono text-sm text-soft sm:text-base">
+                                {t("focus")}
+                            </p>
                         </div>
 
                         <p className="max-w-xl text-base leading-relaxed text-muted sm:text-lg">
@@ -87,7 +91,7 @@ export default async function Home({ params }: Props) {
                             </span>
                         </p>
 
-                        <div className="flex flex-wrap gap-3">
+                        <div className="flex flex-wrap items-center gap-3">
                             <a
                                 href={`mailto:${SITE.email}`}
                                 className="inline-flex items-center gap-2 rounded-md bg-accent px-5 py-2.5 text-sm font-semibold text-ink transition-opacity hover:opacity-90"
@@ -95,19 +99,6 @@ export default async function Home({ params }: Props) {
                                 <FaEnvelope className="h-4 w-4" aria-hidden="true" />
                                 {t("emailCta")}
                             </a>
-                            <a
-                                href={whatsappUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label={t("whatsappLabel")}
-                                className={secondaryButton}
-                            >
-                                <FaWhatsapp className="h-4 w-4 text-accent" aria-hidden="true" />
-                                {t("whatsappCta")}
-                            </a>
-                        </div>
-
-                        <div className="flex flex-wrap gap-3">
                             <a
                                 href={SITE.github}
                                 target="_blank"
@@ -126,24 +117,36 @@ export default async function Home({ params }: Props) {
                                 <FaLinkedin className="h-4 w-4" aria-hidden="true" />
                                 LinkedIn
                             </a>
-                            <a
-                                href={SITE.cvEn}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className={secondaryButton}
-                            >
-                                <FaFilePdf className="h-4 w-4" aria-hidden="true" />
-                                {t("cvEn")}
-                            </a>
-                            <a
-                                href={SITE.cvEs}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className={secondaryButton}
-                            >
-                                <FaFilePdf className="h-4 w-4" aria-hidden="true" />
-                                {t("cvEs")}
-                            </a>
+                            <details className="group/cv relative">
+                                <summary
+                                    className={`${secondaryButton} cursor-pointer list-none select-none [&::-webkit-details-marker]:hidden`}
+                                >
+                                    <FaFilePdf className="h-4 w-4" aria-hidden="true" />
+                                    {t("cv")}
+                                    <FaChevronDown
+                                        className="h-3 w-3 transition-transform group-open/cv:rotate-180"
+                                        aria-hidden="true"
+                                    />
+                                </summary>
+                                <div className="absolute left-0 z-10 mt-2 flex min-w-full flex-col overflow-hidden rounded-md border border-line bg-panel shadow-xl shadow-black/40">
+                                    <a
+                                        href={SITE.cvEn}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="whitespace-nowrap px-4 py-2.5 text-sm text-soft transition-colors hover:bg-white/5 hover:text-white"
+                                    >
+                                        {t("cvEn")}
+                                    </a>
+                                    <a
+                                        href={SITE.cvEs}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="whitespace-nowrap px-4 py-2.5 text-sm text-soft transition-colors hover:bg-white/5 hover:text-white"
+                                    >
+                                        {t("cvEs")}
+                                    </a>
+                                </div>
+                            </details>
                         </div>
                     </div>
 
@@ -296,6 +299,16 @@ export default async function Home({ params }: Props) {
                         >
                             <FaLinkedin className="h-4 w-4" aria-hidden="true" />
                             LinkedIn
+                        </a>
+                        <a
+                            href={whatsappUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={t("whatsappLabel")}
+                            className="inline-flex items-center gap-2 font-medium text-accent transition-opacity hover:opacity-80"
+                        >
+                            <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+                            {t("whatsappCta")}
                         </a>
                     </div>
                 </div>
