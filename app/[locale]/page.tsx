@@ -100,6 +100,16 @@ export default async function Home({ params }: Props) {
                                 {t("emailCta")}
                             </a>
                             <a
+                                href={whatsappUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={t("whatsappLabel")}
+                                className={secondaryButton}
+                            >
+                                <FaWhatsapp className="h-4 w-4 text-accent" aria-hidden="true" />
+                                {t("whatsappCta")}
+                            </a>
+                            <a
                                 href={SITE.github}
                                 target="_blank"
                                 rel="noopener noreferrer"
