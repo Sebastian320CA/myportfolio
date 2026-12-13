@@ -13,11 +13,16 @@ import {
     FaLock,
     FaProjectDiagram,
     FaPython,
+    FaShieldAlt,
 } from "react-icons/fa";
 import {
+    SiAndroid,
     SiApachemaven,
+    SiFastapi,
     SiGradle,
+    SiJavascript,
     SiJsonwebtokens,
+    SiKotlin,
     SiMariadb,
     SiFlask,
     SiMysql,
@@ -73,6 +78,11 @@ export const TECH = {
     kiro: { name: "Kiro", Icon: FaRobot, color: "text-violet-300" },
     vitest: { name: "Vitest", Icon: SiVitest, color: "text-lime-400" },
     vercel: { name: "Vercel", Icon: SiVercel, color: "text-white" },
+    fastapi: { name: "FastAPI", Icon: SiFastapi, color: "text-teal-400" },
+    kotlin: { name: "Kotlin", Icon: SiKotlin, color: "text-violet-400" },
+    android: { name: "Android", Icon: SiAndroid, color: "text-green-400" },
+    javascript: { name: "JavaScript", Icon: SiJavascript, color: "text-yellow-300" },
+    tls: { name: "TLS + cert pinning", Icon: FaShieldAlt, color: "text-emerald-400" },
 } satisfies Record<string, { name: string; Icon: IconType; color: string }>;
 
 export type TechKey = keyof typeof TECH;
