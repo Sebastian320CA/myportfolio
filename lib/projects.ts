@@ -1,6 +1,6 @@
 import type { TechRef } from "./tech";
 
-export type ProjectId = "hauntedAtlas" | "scanner" | "hospitalService" | "monitor" | "ecogrow" | "voting";
+export type ProjectId = "hauntedAtlas" | "scanner" | "nirimote" | "hospitalService" | "monitor" | "ecogrow" | "voting";
 
 export interface Project {
     id: ProjectId;
@@ -45,6 +45,20 @@ export const PROJECTS: Project[] = [
             { key: "jwt" },
             { key: "sqlite" },
             { key: "docker" },
+        ],
+    },
+    {
+        id: "nirimote",
+        youtubeId: "lBYw4d7e8jM",
+        repoUrl: "https://github.com/Sebastian320CA/NiriMote",
+        tech: [
+            { key: "python" },
+            { key: "fastapi" },
+            { key: "kotlin" },
+            { key: "android" },
+            { key: "javascript" },
+            { key: "tls" },
+            { key: "linux" },
         ],
     },
     {

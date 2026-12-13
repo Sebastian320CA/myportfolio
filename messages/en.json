@@ -94,6 +94,11 @@
         "title": "VulnScope: Vulnerability Scanner",
         "description": "Web platform where you upload a compressed project and get a security report: where each vulnerability is (file and line), whether the project passes a Quality Gate, and how to fix it. It is similar to SonarQube, but simpler, more intuitive and used straight from the browser. Reports can be downloaded as PDF. Built by a team with Python, hexagonal architecture, JWT authentication and Docker."
       },
+      "nirimote": {
+        "kind": "Android App + Linux Agent · Personal Project",
+        "title": "NiriMote: your niri desktop in your pocket",
+        "description": "An Android app and a Python agent that turn a phone into a control panel and remote for a Linux PC running the niri window manager. From the phone you can watch live system stats, control music and volume (even per app), see and move windows, use the phone as a touchpad and keyboard, read the PC's notifications and send files or links. The connection is encrypted with TLS, and the app pins the PC's certificate after a one-time fingerprint check. Pairing is opt-in and rate limited, every feature can be switched off, and a lost phone can be revoked from the PC. The panel is plain HTML, CSS and JavaScript with animated gauges and charts."
+      },
       "hospitalService": {
         "kind": "Full-Stack · Academic Project",
         "title": "SIGEBEX Hospital Service (Synexis)",
