@@ -1,6 +1,6 @@
 import type { TechRef } from "./tech";
 
-export type ProjectId = "hauntedAtlas" | "scanner" | "nirimote" | "hospitalService" | "monitor" | "ecogrow" | "voting";
+export type ProjectId = "chaosbrake" | "hauntedAtlas" | "scanner" | "nirimote" | "hospitalService" | "monitor" | "ecogrow" | "voting";
 
 export interface Project {
     id: ProjectId;
@@ -15,6 +15,21 @@ export interface Project {
 }
 
 export const PROJECTS: Project[] = [
+    {
+        id: "chaosbrake",
+        youtubeId: "vm1LEORLo0c",
+        repoUrl: "https://github.com/Sebastian320CA/ChaosBrake",
+        tech: [
+            { key: "c" },
+            { key: "qnx", label: "QNX 8.0" },
+            { key: "realtime" },
+            { key: "qemu" },
+            { key: "python" },
+            { key: "javascript" },
+            { key: "linux" },
+            { key: "kiro" },
+        ],
+    },
     {
         id: "hauntedAtlas",
         youtubeId: "Of9ylUm_1ho",

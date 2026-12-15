@@ -41,13 +41,15 @@
       "label": "Proyecto destacado",
       "highlightsTitle": "Puntos clave",
       "highlights": [
-        "Arquitectura hexagonal (puertos y adaptadores) para mantener las reglas de negocio independientes de la base de datos y de la interfaz",
-        "PostgreSQL en Docker, con SonarQube para el análisis estático del código"
+        "100 de 100 recuperaciones en 100 fallos kill -9: mediana de 2.6 ms y peor caso de 4.1 ms, por debajo del periodo del sensor de 10 ms",
+        "Escrito en C con el paso de mensajes nativo de QNX, pulsos y prioridades de tiempo real; el AEB decide cada lectura en unos 20 µs",
+        "Dashboard en vivo con la escena de la carretera y la línea de tiempo de la corrida; toda la demo corre dentro de QNX 8.0"
       ],
-      "description": "Sistema de monitoreo de las plataformas críticas de un hospital universitario. Verifica la disponibilidad de Admisiones, Laboratorio e Historias Clínicas, y calcula en tiempo real el nivel de severidad general del hospital.",
-      "title": "Monitor del Estado Operativo Hospitalario",
+      "description": "Un prototipo de frenado autónomo de emergencia sobre QNX 8.0, el sistema operativo de tiempo real que usan millones de coches. Responde una pregunta con mediciones: si el proceso que decide frenar se cae, ¿el sistema se recupera antes de la siguiente lectura del sensor? Un proceso Guardian reinicia el AEB en milisegundos y el coche frena igual; sin él, el mismo fallo termina en choque.",
+      "title": "ChaosBrake: frenado de emergencia que sobrevive a kill -9",
       "viewAll": "Ver todos los proyectos",
-      "repo": "Ver repositorio"
+      "repo": "Ver repositorio",
+      "video": "Ver la demo"
     },
     "contact": {
       "title": "Hablemos",
@@ -84,6 +86,11 @@
     "videoOnly": "Solo video de demostración (código fuente no disponible)",
     "videoTitle": "Video de demostración: {title}",
     "items": {
+      "chaosbrake": {
+        "kind": "Sistema de tiempo real · QNX Global Hackathon 2026",
+        "title": "ChaosBrake: frenado de emergencia que sobrevive a kill -9",
+        "description": "Un prototipo de frenado autónomo de emergencia sobre QNX 8.0 que plantea una pregunta: si el software que decide frenar se cae, ¿el coche frena igual? Un coche simulado se acerca a un obstáculo, un proceso AEB decide cuándo avisar y cuándo frenar, y un proceso Guardian lo reinicia en cuanto muere. Una campaña de fallos mata al AEB a propósito con kill -9: en 100 fallos se recuperó siempre, con una mediana de 2.6 ms y un peor caso de 4.1 ms, siempre antes de la siguiente lectura del sensor de 10 ms. Sin el Guardian, el mismo fallo hace que el coche choque. Escrito en C con el paso de mensajes nativo de QNX y prioridades de tiempo real, con un dashboard en vivo; toda la demo corre dentro de QNX. Hecho con Kiro para la QNX Global Hackathon 2026."
+      },
       "hauntedAtlas": {
         "kind": "Aplicación web · Hackathon Kiroween 2026",
         "title": "Haunted Atlas: un mapa vivo para libros impresos",

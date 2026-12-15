@@ -10,6 +10,8 @@ import {
     FaJava,
     FaLeaf,
     FaLinux,
+    FaMicrochip,
+    FaStopwatch,
     FaLock,
     FaProjectDiagram,
     FaPython,
@@ -18,6 +20,7 @@ import {
 import {
     SiAndroid,
     SiApachemaven,
+    SiC,
     SiFastapi,
     SiGradle,
     SiJavascript,
@@ -30,6 +33,7 @@ import {
     SiNodedotjs,
     SiMaplibre,
     SiPostgresql,
+    SiQemu,
     SiReact,
     SiSonarqubecloud,
     SiSqlite,
@@ -83,6 +87,10 @@ export const TECH = {
     android: { name: "Android", Icon: SiAndroid, color: "text-green-400" },
     javascript: { name: "JavaScript", Icon: SiJavascript, color: "text-yellow-300" },
     tls: { name: "TLS + cert pinning", Icon: FaShieldAlt, color: "text-emerald-400" },
+    c: { name: "C", Icon: SiC, color: "text-sky-400" },
+    qnx: { name: "QNX", Icon: FaMicrochip, color: "text-red-400" },
+    realtime: { name: "Real-time systems", Icon: FaStopwatch, color: "text-amber-400" },
+    qemu: { name: "QEMU", Icon: SiQemu, color: "text-orange-400" },
 } satisfies Record<string, { name: string; Icon: IconType; color: string }>;
 
 export type TechKey = keyof typeof TECH;
