@@ -8,6 +8,7 @@ import {
     FaLinkedin,
     FaMapMarkerAlt,
     FaWhatsapp,
+    FaYoutube,
 } from "react-icons/fa";
 import { Link } from "@/i18n/navigation";
 import { PROJECTS } from "@/lib/projects";
@@ -39,7 +40,7 @@ export default async function Home({ params }: Props) {
     setRequestLocale(locale);
     const t = await getTranslations("home");
 
-    const monitor = PROJECTS.find((p) => p.id === "monitor")!;
+    const featured = PROJECTS.find((p) => p.id === "chaosbrake")!;
     const highlights = t.raw("featured.highlights") as string[];
     const whatsappUrl = `https://wa.me/${SITE.phone}?text=${encodeURIComponent(
         t("whatsappMessage"),
@@ -186,7 +187,7 @@ export default async function Home({ params }: Props) {
                             <p className="pt-3">
                                 <span className="text-accent">$</span> ls projects/
                             </p>
-                            <p className="text-soft">haunted-atlas/  hospital-service/  san_rafael/  areas-de-vida/</p>
+                            <p className="text-soft">chaosbrake/  haunted-atlas/  hospital-service/  san_rafael/</p>
                             <p className="pt-3">
                                 <span className="text-accent">$</span> status
                             </p>
@@ -245,20 +246,31 @@ export default async function Home({ params }: Props) {
                             {t("featured.description")}
                         </p>
                         <ul className="mt-5 flex flex-wrap gap-2">
-                            {monitor.tech.map((tech) => (
+                            {featured.tech.map((tech) => (
                                 <TechChip key={tech.key} tech={tech} />
                             ))}
                         </ul>
                         <div className="mt-6 flex flex-wrap gap-3">
-                            {monitor.repoUrl && (
+                            {featured.repoUrl && (
                                 <a
-                                    href={monitor.repoUrl}
+                                    href={featured.repoUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center gap-2 rounded-md bg-accent px-4 py-2 text-sm font-semibold text-ink transition-opacity hover:opacity-90"
                                 >
                                     <FaGithub className="h-4 w-4" aria-hidden="true" />
                                     {t("featured.repo")}
+                                </a>
+                            )}
+                            {featured.youtubeId && (
+                                <a
+                                    href={`https://youtu.be/${featured.youtubeId}`}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className={secondaryButton}
+                                >
+                                    <FaYoutube className="h-4 w-4 text-accent" aria-hidden="true" />
+                                    {t("featured.video")}
                                 </a>
                             )}
                             <Link href="/projects" className={secondaryButton}>

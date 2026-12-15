@@ -41,13 +41,15 @@
       "label": "Featured project",
       "highlightsTitle": "Highlights",
       "highlights": [
-        "Hexagonal architecture (ports and adapters) to keep business rules independent from the database and the UI",
-        "Dockerized PostgreSQL, with SonarQube for static code analysis"
+        "100 of 100 recoveries over 100 kill -9 faults: median 2.6 ms, worst case 4.1 ms, below the 10 ms sensor period",
+        "Written in C with QNX native message passing, pulses and real-time priorities; the AEB decides each reading in about 20 µs",
+        "Live dashboard with a road scene and a run timeline; the whole demo runs inside QNX 8.0"
       ],
-      "description": "Monitoring system for the critical platforms of a university hospital. It checks the availability of Admissions, Laboratory and Medical Records, and calculates the hospital's overall severity level in real time.",
-      "title": "Hospital Operational Status Monitor",
+      "description": "An Automatic Emergency Braking prototype on QNX 8.0, the real-time OS used in millions of cars. It answers one question with measurements: if the process that decides to brake crashes, does the system recover before the next sensor reading? A Guardian process restarts the AEB in milliseconds, so the car still stops; without it, the same fault ends in a crash.",
+      "title": "ChaosBrake: emergency braking that survives kill -9",
       "viewAll": "See all projects",
-      "repo": "View repository"
+      "repo": "View repository",
+      "video": "Watch the demo"
     },
     "contact": {
       "title": "Let's talk",
@@ -84,6 +86,11 @@
     "videoOnly": "Video demonstration only (source code unavailable)",
     "videoTitle": "Demo video: {title}",
     "items": {
+      "chaosbrake": {
+        "kind": "Real-time System · QNX Global Hackathon 2026",
+        "title": "ChaosBrake: emergency braking that survives kill -9",
+        "description": "An Automatic Emergency Braking prototype on QNX 8.0 that asks one question: if the software that decides to brake crashes, does the car still stop? A simulated car approaches an obstacle, an AEB process decides when to warn and when to brake, and a Guardian process restarts the AEB the moment it dies. A fault campaign kills the AEB on purpose with kill -9: over 100 faults it recovered every time, with a median of 2.6 ms and a worst case of 4.1 ms, always before the next 10 ms sensor reading. Without the Guardian the same fault makes the car crash. Written in C with QNX native message passing and real-time priorities, with a live dashboard; the whole demo runs inside QNX. Built with Kiro for the QNX Global Hackathon 2026."
+      },
       "hauntedAtlas": {
         "kind": "Web App · Kiroween 2026 Hackathon",
         "title": "Haunted Atlas: a living map for printed books",
