@@ -24,12 +24,12 @@ export default async function Image({
                     flexDirection: "column",
                     justifyContent: "center",
                     padding: "0 90px",
-                    background: "#0a0c0f",
-                    color: "#e8ecf1",
+                    background: "#1a1b26",
+                    color: "#c0caf5",
                 }}
             >
-                <div style={{ display: "flex", fontSize: 30, color: "#8a94a3" }}>
-                    <span style={{ color: "#4ade80" }}>$</span>
+                <div style={{ display: "flex", fontSize: 30, color: "#8b92b8" }}>
+                    <span style={{ color: "#9ece6a" }}>$</span>
                     <span style={{ marginLeft: 16 }}>whoami</span>
                 </div>
                 <div
@@ -47,7 +47,7 @@ export default async function Image({
                         display: "flex",
                         fontSize: 54,
                         fontWeight: 600,
-                        color: "#4ade80",
+                        color: "#9ece6a",
                         marginTop: 8,
                     }}
                 >
@@ -57,7 +57,7 @@ export default async function Image({
                     style={{
                         display: "flex",
                         fontSize: 32,
-                        color: "#8a94a3",
+                        color: "#8b92b8",
                         marginTop: 36,
                     }}
                 >
