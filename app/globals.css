@@ -1,15 +1,23 @@
 @import "tailwindcss";
 
+/* Tokyo Night palette, matching the Starship prompt used on the author's machine. */
 @theme inline {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
   --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
 
-  --color-ink: #0a0c0f;
-  --color-panel: #101318;
-  --color-line: #1f252d;
-  --color-muted: #8a94a3;
-  --color-soft: #c3cad5;
-  --color-accent: #4ade80;
+  --color-ink: #1a1b26;
+  --color-panel: #1f2335;
+  --color-line: #2f334d;
+  --color-dim: #565f89;
+  --color-muted: #8b92b8;
+  --color-soft: #a9b1d6;
+  --color-fg: #c0caf5;
+  --color-accent: #9ece6a;
+  --color-blue: #7aa2f7;
+  --color-cyan: #7dcfff;
+  --color-purple: #bb9af7;
+  --color-yellow: #e0af68;
+  --color-red: #f7768e;
 }
 
 html {
@@ -18,29 +26,72 @@ html {
 
 body {
   background: var(--color-ink);
-  color: #e8ecf1;
+  color: var(--color-fg);
 }
 
 ::selection {
-  background: color-mix(in srgb, var(--color-accent) 30%, transparent);
+  background: color-mix(in srgb, var(--color-blue) 35%, transparent);
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-accent);
+  outline: 2px solid var(--color-blue);
   outline-offset: 2px;
 }
 
-/* Faint grid used behind the hero. */
-.bg-grid {
-  background-image:
-    linear-gradient(to right, rgb(255 255 255 / 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(255 255 255 / 0.04) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: radial-gradient(ellipse at top, black 30%, transparent 75%);
+/* Command typed character by character. `--chars` is the text length. */
+.typing {
+  display: inline-block;
+  vertical-align: bottom;
+  overflow: hidden;
+  white-space: nowrap;
+  width: calc(var(--chars) * 1ch);
+  animation: typing var(--dur, 0.6s) steps(var(--chars)) var(--delay, 0s) both;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+}
+
+/* Command output that appears after its command finishes typing. */
+.reveal {
+  animation: reveal 0.35s ease-out var(--delay, 0s) both;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+}
+
+/* Blinking block cursor, shown on the last prompt. */
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1.1em;
+  vertical-align: text-bottom;
+  background: var(--color-soft);
+  animation:
+    reveal 0.01s linear var(--delay, 0s) both,
+    blink 1.1s steps(1) calc(var(--delay, 0s) + 0.01s) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .typing,
+  .reveal,
+  .cursor {
+    animation: none;
   }
 }
