@@ -15,6 +15,7 @@ import { Link } from "@/i18n/navigation";
 import { PROJECTS } from "@/lib/projects";
 import { SITE } from "@/lib/site";
 import type { TechRef } from "@/lib/tech";
+import Penguin from "../components/Penguin";
 import Prompt from "../components/Prompt";
 import TechChip from "../components/TechChip";
 import TerminalWindow from "../components/TerminalWindow";
@@ -73,17 +74,29 @@ export default async function Home({ params }: Props) {
                                 delay={0.2}
                                 duration={0.4}
                             />
-                            <div className={`reveal ${outputBlock}`} style={at(0.65)}>
-                                <p className="text-sm text-dim">{t("greeting")}</p>
-                                <h1 className="mt-1 break-words text-3xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-                                    {SITE.name}
-                                </h1>
-                                <p className="mt-3 text-xl font-semibold text-accent sm:text-3xl">
-                                    {t("role")}
-                                </p>
-                                <p className="mt-2 text-sm text-soft sm:text-base">
-                                    {t("focus")}
-                                </p>
+                            <div
+                                className={`reveal ${outputBlock} grid items-center gap-8 md:grid-cols-[1fr_auto]`}
+                                style={at(0.65)}
+                            >
+                                <div>
+                                    <p className="text-sm text-dim">{t("greeting")}</p>
+                                    <h1 className="mt-1 break-words text-3xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+                                        {SITE.name}
+                                    </h1>
+                                    <p className="mt-3 text-xl font-semibold text-accent sm:text-3xl">
+                                        {t("role")}
+                                    </p>
+                                    <p className="mt-2 text-sm text-soft sm:text-base">
+                                        {t("focus")}
+                                    </p>
+                                </div>
+                                <div className="justify-self-center md:justify-self-end">
+                                    <Penguin
+                                        says={t("penguin.says")}
+                                        alt={t("penguin.alt")}
+                                        delay={1}
+                                    />
+                                </div>
                             </div>
                         </div>
 
