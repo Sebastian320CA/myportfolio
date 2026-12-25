@@ -21,11 +21,11 @@ const Footer = async () => {
                     <div className="flex flex-col items-center md:items-start">
                         <Link href="/" className="flex items-center gap-3">
                             <Image
-                                src="/penguin.webp"
+                                src="/Logo.png"
                                 alt={nav("logoAlt")}
-                                width={287}
-                                height={353}
-                                className="h-9 w-auto"
+                                width={32}
+                                height={32}
+                                className="object-contain"
                             />
                             <span className="text-sm font-bold">
                                 <span className="text-accent">sebastian</span>

@@ -31,11 +31,11 @@ const NavBar = () => {
                     className="group flex items-center gap-3"
                 >
                     <Image
-                        src="/penguin.webp"
+                        src="/Logo.png"
                         alt={t("logoAlt")}
-                        width={287}
-                        height={353}
-                        className="h-9 w-auto transition-transform duration-200 group-hover:-rotate-6 group-hover:scale-105"
+                        width={40}
+                        height={40}
+                        className="h-10 w-10 object-contain transition-transform duration-200 group-hover:scale-105"
                         priority
                     />
                     <span className="text-sm font-bold">
