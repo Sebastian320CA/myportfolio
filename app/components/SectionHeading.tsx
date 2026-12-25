@@ -8,7 +8,7 @@ const SectionHeading = ({
     intro?: string;
 }) => (
     <div className="mb-12">
-        <span className="text-xs uppercase tracking-widest text-accent">
+        <span className="font-mono text-xs uppercase tracking-widest text-accent">
             {"// "}
             {label}
         </span>
