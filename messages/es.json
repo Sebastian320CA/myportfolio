@@ -28,10 +28,6 @@
     "whatsappMessage": "Hola Sebastian, vi tu portafolio y me gustaría hablar contigo.",
     "cvEn": "CV (English)",
     "cvEs": "CV (Español)",
-    "penguin": {
-      "says": "Uso Arch, por cierto.",
-      "alt": "Mascota pingüino con un símbolo de código en la barriga"
-    },
     "terminal": {
       "stackFile": "stack.txt",
       "status": "disponible para prácticas y roles junior"

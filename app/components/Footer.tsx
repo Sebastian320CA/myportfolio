@@ -21,15 +21,14 @@ const Footer = async () => {
                     <div className="flex flex-col items-center md:items-start">
                         <Link href="/" className="flex items-center gap-3">
                             <Image
-                                src="/penguin.webp"
+                                src="/Logo.png"
                                 alt={nav("logoAlt")}
-                                width={287}
-                                height={353}
-                                className="h-9 w-auto"
+                                width={32}
+                                height={32}
+                                className="object-contain"
                             />
-                            <span className="text-sm font-bold">
-                                <span className="text-accent">sebastian</span>
-                                <span className="text-cyan">@archlinux</span>
+                            <span className="font-mono text-sm font-semibold text-white">
+                                sebastian<span className="text-accent">.dev</span>
                             </span>
                         </Link>
                         <p className="mt-3 max-w-xs text-center text-sm leading-relaxed md:text-left">
@@ -38,7 +37,7 @@ const Footer = async () => {
                     </div>
 
                     <div className="flex flex-col items-center gap-3 md:items-start">
-                        <h2 className="text-xs uppercase tracking-widest text-blue">
+                        <h2 className="font-mono text-xs uppercase tracking-widest text-accent">
                             {t("navigation")}
                         </h2>
                         <ul className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm md:justify-start">
@@ -46,7 +45,7 @@ const Footer = async () => {
                                 <li key={href}>
                                     <Link
                                         href={href}
-                                        className="transition-colors hover:text-fg"
+                                        className="transition-colors hover:text-white"
                                     >
                                         {label}
                                     </Link>
@@ -56,7 +55,7 @@ const Footer = async () => {
                     </div>
 
                     <div className="flex flex-col items-center gap-3 md:items-end">
-                        <h2 className="text-xs uppercase tracking-widest text-blue">
+                        <h2 className="font-mono text-xs uppercase tracking-widest text-accent">
                             {t("connect")}
                         </h2>
                         <ul className="flex gap-5 text-sm">
@@ -65,7 +64,7 @@ const Footer = async () => {
                                     href={SITE.github}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="transition-colors hover:text-fg"
+                                    className="transition-colors hover:text-white"
                                 >
                                     GitHub
                                 </a>
@@ -75,7 +74,7 @@ const Footer = async () => {
                                     href={SITE.linkedin}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="transition-colors hover:text-fg"
+                                    className="transition-colors hover:text-white"
                                 >
                                     LinkedIn
                                 </a>
@@ -86,9 +85,6 @@ const Footer = async () => {
 
                 <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-line pt-6 text-xs text-muted/70 md:flex-row">
                     <p>
-                        <span className="text-accent" aria-hidden="true">
-                            ❯{" "}
-                        </span>
                         © {new Date().getFullYear()} {SITE.name}. {t("rights")}
                     </p>
                     <p>{t("built")}</p>

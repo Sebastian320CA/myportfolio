@@ -28,7 +28,7 @@ const LanguageSwitcher = () => {
                         className={`rounded px-2 py-1 uppercase transition-colors ${
                             active
                                 ? "bg-accent text-ink font-semibold"
-                                : "text-muted hover:text-fg"
+                                : "text-muted hover:text-white"
                         }`}
                     >
                         {code}
